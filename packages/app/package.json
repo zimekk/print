@@ -29,7 +29,7 @@
     "express": "^5.0.0",
     "isomorphic-style-loader": "^6.0.0",
     "morgan": "^1.10.0",
-    "puppeteer": "^25.0.0",
+    "puppeteer": "^26.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "rxjs": "^7.8.0",
