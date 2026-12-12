@@ -372,7 +372,7 @@ importers:
         version: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.34)(sharp@0.35.6(@types/node@26.6.12))(webpack-cli@6.0.1)
       webpack-dev-middleware:
         specifier: ^8.0.0
-        version: 8.7.4(webpack@5.113.0)
+        version: 8.8.0(webpack@5.113.0)
       webpack-hot-middleware:
         specifier: ^2.25.3
         version: 2.26.1
@@ -6066,8 +6066,8 @@ packages:
       webpack-dev-server:
         optional: true
 
-  webpack-dev-middleware@8.7.4:
-    resolution: {integrity: sha512-oQqbU/oUkUM9HWG0062z2vb/DoHFq0U6WzOy0QzFmbx3Qc1hR3m/M8GT+T/ucu39+CuVRbEqYuGVNAQZU6Gm0A==}
+  webpack-dev-middleware@8.8.0:
+    resolution: {integrity: sha512-XKRDpdl7s3ACIfsgSBTA43lcJrVgDGQdrfDtbJ2INz9lcm5AU3jiwoskIDedk0kDoSpzv+X35uvKxVNfpxIQMA==}
     engines: {node: '>= 20.9.0'}
     peerDependencies:
       webpack: ^5.101.0
@@ -12187,7 +12187,7 @@ snapshots:
     optionalDependencies:
       webpack-dev-server: 6.2.1(supports-color@8.1.1)(webpack-cli@6.0.1)(webpack@5.113.0)
 
-  webpack-dev-middleware@8.7.4(webpack@5.113.0):
+  webpack-dev-middleware@8.8.0(webpack@5.113.0):
     dependencies:
       memfs: 4.80.1
       mime-db: 1.54.0
@@ -12224,7 +12224,7 @@ snapshots:
       selfsigned: 5.5.0
       serve-index: 1.9.2(supports-color@8.1.1)
       tinyglobby: 0.2.17
-      webpack-dev-middleware: 8.7.4(webpack@5.113.0)
+      webpack-dev-middleware: 8.8.0(webpack@5.113.0)
       ws: 8.23.2
     optionalDependencies:
       webpack: 5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.34)(sharp@0.35.6(@types/node@26.6.12))(webpack-cli@6.0.1)
