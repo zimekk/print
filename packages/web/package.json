@@ -52,7 +52,7 @@
     "favicons-webpack-plugin": "^6.0.0",
     "file-loader": "^6.2.0",
     "html-webpack-plugin": "^5.5.0",
-    "sass": "^1.77.8",
+    "sass": "^2.0.0",
     "sass-loader": "^17.0.0",
     "serve": "^14.2.3",
     "stream-browserify": "^3.0.0",
