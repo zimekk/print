@@ -372,7 +372,7 @@ importers:
         version: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.34)(sharp@0.35.6(@types/node@26.6.12))(webpack-cli@6.0.1)
       webpack-dev-middleware:
         specifier: ^8.0.0
-        version: 8.9.1(webpack@5.114.5)
+        version: 8.10.0(webpack@5.114.5)
       webpack-hot-middleware:
         specifier: ^2.25.3
         version: 2.26.1
@@ -6049,15 +6049,6 @@ packages:
 
   webpack-dev-middleware@8.10.0:
     resolution: {integrity: sha512-1/C/Cm4dxnNTlAqCJCgihU+H+KJyui8fUD9B/iyfFN0/A4T8lroq1xkPiTXcgC6S3ouySqXMdkJOkadsMcL4/A==}
-    engines: {node: '>= 20.9.0'}
-    peerDependencies:
-      webpack: ^5.101.0
-    peerDependenciesMeta:
-      webpack:
-        optional: true
-
-  webpack-dev-middleware@8.9.1:
-    resolution: {integrity: sha512-mhgm35HT7g1KVFMS4pIRPU3Qm83/CwPmGyetCGoJYH1FtpfAV186No2vFo3u+Tg028KNvM85yGal1cKVvIo16w==}
     engines: {node: '>= 20.9.0'}
     peerDependencies:
       webpack: ^5.101.0
@@ -12125,18 +12116,6 @@ snapshots:
       memfs: 4.80.1
       mime-db: 1.54.0
       schema-utils: 4.8.8(webpack@5.114.5)
-    optionalDependencies:
-      webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.34)(sharp@0.35.6(@types/node@26.6.12))(webpack-cli@6.0.1)
-      ws: 8.23.4
-    transitivePeerDependencies:
-      - bufferutil
-      - utf-8-validate
-
-  webpack-dev-middleware@8.9.1(webpack@5.114.5):
-    dependencies:
-      memfs: 4.80.1
-      mime-db: 1.54.0
-      schema-utils: 4.8.7(webpack@5.114.5)
     optionalDependencies:
       webpack: 5.114.5(clean-css@5.3.3)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.34)(sharp@0.35.6(@types/node@26.6.12))(webpack-cli@6.0.1)
       ws: 8.23.4
